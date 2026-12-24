@@ -331,46 +331,46 @@ inline VLType<T, m> rv_setvl(std::size_t avl) {
     switch (sizeof(T)) {
     case 1:
         switch (m) {
-        case LMUL_mf8: vl = __riscv_vsetvl_e8mf8(avl);
-        case LMUL_mf4: vl = __riscv_vsetvl_e8mf4(avl);
-        case LMUL_mf2: vl = __riscv_vsetvl_e8mf2(avl);
-        case LMUL_m1:  vl = __riscv_vsetvl_e8m1 (avl);
-        case LMUL_m2:  vl = __riscv_vsetvl_e8m2 (avl);
-        case LMUL_m4:  vl = __riscv_vsetvl_e8m4 (avl);
-        case LMUL_m8:  vl = __riscv_vsetvl_e8m8 (avl);
+        case LMUL_mf8: vl = __riscv_vsetvl_e8mf8(avl); break;
+        case LMUL_mf4: vl = __riscv_vsetvl_e8mf4(avl); break;
+        case LMUL_mf2: vl = __riscv_vsetvl_e8mf2(avl); break;
+        case LMUL_m1:  vl = __riscv_vsetvl_e8m1 (avl); break;
+        case LMUL_m2:  vl = __riscv_vsetvl_e8m2 (avl); break;
+        case LMUL_m4:  vl = __riscv_vsetvl_e8m4 (avl); break;
+        case LMUL_m8:  vl = __riscv_vsetvl_e8m8 (avl); break;
         }
         break;
     case 2:
         switch (m) {
-        case LMUL_mf8: vl = __riscv_vsetvl_e16mf4(avl * 2) / 2;
-        case LMUL_mf4: vl = __riscv_vsetvl_e16mf4(avl);
-        case LMUL_mf2: vl = __riscv_vsetvl_e16mf2(avl);
-        case LMUL_m1:  vl = __riscv_vsetvl_e16m1 (avl);
-        case LMUL_m2:  vl = __riscv_vsetvl_e16m2 (avl);
-        case LMUL_m4:  vl = __riscv_vsetvl_e16m4 (avl);
-        case LMUL_m8:  vl = __riscv_vsetvl_e16m8 (avl);
+        case LMUL_mf8: vl = __riscv_vsetvl_e16mf4(avl * 2) / 2; break;
+        case LMUL_mf4: vl = __riscv_vsetvl_e16mf4(avl); break;
+        case LMUL_mf2: vl = __riscv_vsetvl_e16mf2(avl); break;
+        case LMUL_m1:  vl = __riscv_vsetvl_e16m1 (avl); break;
+        case LMUL_m2:  vl = __riscv_vsetvl_e16m2 (avl); break;
+        case LMUL_m4:  vl = __riscv_vsetvl_e16m4 (avl); break;
+        case LMUL_m8:  vl = __riscv_vsetvl_e16m8 (avl); break;
         }
         break;
     case 4:
         switch (m) {
-        case LMUL_mf8: vl = __riscv_vsetvl_e32mf2(avl * 4) / 4;
-        case LMUL_mf4: vl = __riscv_vsetvl_e32mf2(avl * 2) / 2;
-        case LMUL_mf2: vl = __riscv_vsetvl_e32mf2(avl);
-        case LMUL_m1:  vl = __riscv_vsetvl_e32m1 (avl);
-        case LMUL_m2:  vl = __riscv_vsetvl_e32m2 (avl);
-        case LMUL_m4:  vl = __riscv_vsetvl_e32m4 (avl);
-        case LMUL_m8:  vl = __riscv_vsetvl_e32m8 (avl);
+        case LMUL_mf8: vl = __riscv_vsetvl_e32mf2(avl * 4) / 4; break;
+        case LMUL_mf4: vl = __riscv_vsetvl_e32mf2(avl * 2) / 2; break;
+        case LMUL_mf2: vl = __riscv_vsetvl_e32mf2(avl); break;
+        case LMUL_m1:  vl = __riscv_vsetvl_e32m1 (avl); break;
+        case LMUL_m2:  vl = __riscv_vsetvl_e32m2 (avl); break;
+        case LMUL_m4:  vl = __riscv_vsetvl_e32m4 (avl); break;
+        case LMUL_m8:  vl = __riscv_vsetvl_e32m8 (avl); break;
         }
         break;
     case 8:
         switch (m) {
-        case LMUL_mf8: vl = __riscv_vsetvl_e64m1 (avl * 8) / 8;
-        case LMUL_mf4: vl = __riscv_vsetvl_e64m1 (avl * 4) / 4;
-        case LMUL_mf2: vl = __riscv_vsetvl_e64m1 (avl * 2) / 2;
-        case LMUL_m1:  vl = __riscv_vsetvl_e64m1 (avl);
-        case LMUL_m2:  vl = __riscv_vsetvl_e64m2 (avl);
-        case LMUL_m4:  vl = __riscv_vsetvl_e64m4 (avl);
-        case LMUL_m8:  vl = __riscv_vsetvl_e64m8 (avl);
+        case LMUL_mf8: vl = __riscv_vsetvl_e64m1 (avl * 8) / 8; break;
+        case LMUL_mf4: vl = __riscv_vsetvl_e64m1 (avl * 4) / 4; break;
+        case LMUL_mf2: vl = __riscv_vsetvl_e64m1 (avl * 2) / 2; break;
+        case LMUL_m1:  vl = __riscv_vsetvl_e64m1 (avl); break;
+        case LMUL_m2:  vl = __riscv_vsetvl_e64m2 (avl); break;
+        case LMUL_m4:  vl = __riscv_vsetvl_e64m4 (avl); break;
+        case LMUL_m8:  vl = __riscv_vsetvl_e64m8 (avl); break;
         }
     }
     // Make some assurances to the compiler about the range of results,
@@ -395,46 +395,46 @@ inline VLType<T, m> rv_setvlmax() {
     switch (sizeof(T)) {
     case 1:
         switch (m) {
-        case LMUL_mf8: vl = __riscv_vsetvlmax_e8mf8();
-        case LMUL_mf4: vl = __riscv_vsetvlmax_e8mf4();
-        case LMUL_mf2: vl = __riscv_vsetvlmax_e8mf2();
-        case LMUL_m1:  vl = __riscv_vsetvlmax_e8m1 ();
-        case LMUL_m2:  vl = __riscv_vsetvlmax_e8m2 ();
-        case LMUL_m4:  vl = __riscv_vsetvlmax_e8m4 ();
-        case LMUL_m8:  vl = __riscv_vsetvlmax_e8m8 ();
+        case LMUL_mf8: vl = __riscv_vsetvlmax_e8mf8(); break;
+        case LMUL_mf4: vl = __riscv_vsetvlmax_e8mf4(); break;
+        case LMUL_mf2: vl = __riscv_vsetvlmax_e8mf2(); break;
+        case LMUL_m1:  vl = __riscv_vsetvlmax_e8m1 (); break;
+        case LMUL_m2:  vl = __riscv_vsetvlmax_e8m2 (); break;
+        case LMUL_m4:  vl = __riscv_vsetvlmax_e8m4 (); break;
+        case LMUL_m8:  vl = __riscv_vsetvlmax_e8m8 (); break;
         }
         break;
     case 2:
         switch (m) {
-        case LMUL_mf8: vl = __riscv_vsetvlmax_e16mf4() / 2;
-        case LMUL_mf4: vl = __riscv_vsetvlmax_e16mf4();
-        case LMUL_mf2: vl = __riscv_vsetvlmax_e16mf2();
-        case LMUL_m1:  vl = __riscv_vsetvlmax_e16m1 ();
-        case LMUL_m2:  vl = __riscv_vsetvlmax_e16m2 ();
-        case LMUL_m4:  vl = __riscv_vsetvlmax_e16m4 ();
-        case LMUL_m8:  vl = __riscv_vsetvlmax_e16m8 ();
+        case LMUL_mf8: vl = __riscv_vsetvlmax_e16mf4() / 2; break;
+        case LMUL_mf4: vl = __riscv_vsetvlmax_e16mf4(); break;
+        case LMUL_mf2: vl = __riscv_vsetvlmax_e16mf2(); break;
+        case LMUL_m1:  vl = __riscv_vsetvlmax_e16m1 (); break;
+        case LMUL_m2:  vl = __riscv_vsetvlmax_e16m2 (); break;
+        case LMUL_m4:  vl = __riscv_vsetvlmax_e16m4 (); break;
+        case LMUL_m8:  vl = __riscv_vsetvlmax_e16m8 (); break;
         }
         break;
     case 4:
         switch (m) {
-        case LMUL_mf8: vl = __riscv_vsetvlmax_e32mf2() / 4;
-        case LMUL_mf4: vl = __riscv_vsetvlmax_e32mf2() / 2;
-        case LMUL_mf2: vl = __riscv_vsetvlmax_e32mf2();
-        case LMUL_m1:  vl = __riscv_vsetvlmax_e32m1 ();
-        case LMUL_m2:  vl = __riscv_vsetvlmax_e32m2 ();
-        case LMUL_m4:  vl = __riscv_vsetvlmax_e32m4 ();
-        case LMUL_m8:  vl = __riscv_vsetvlmax_e32m8 ();
+        case LMUL_mf8: vl = __riscv_vsetvlmax_e32mf2() / 4; break;
+        case LMUL_mf4: vl = __riscv_vsetvlmax_e32mf2() / 2; break;
+        case LMUL_mf2: vl = __riscv_vsetvlmax_e32mf2(); break;
+        case LMUL_m1:  vl = __riscv_vsetvlmax_e32m1 (); break;
+        case LMUL_m2:  vl = __riscv_vsetvlmax_e32m2 (); break;
+        case LMUL_m4:  vl = __riscv_vsetvlmax_e32m4 (); break;
+        case LMUL_m8:  vl = __riscv_vsetvlmax_e32m8 (); break;
         }
         break;
     case 8:
         switch (m) {
-        case LMUL_mf8: vl = __riscv_vsetvlmax_e64m1 () / 8;
-        case LMUL_mf4: vl = __riscv_vsetvlmax_e64m1 () / 4;
-        case LMUL_mf2: vl = __riscv_vsetvlmax_e64m1 () / 2;
-        case LMUL_m1:  vl = __riscv_vsetvlmax_e64m1 ();
-        case LMUL_m2:  vl = __riscv_vsetvlmax_e64m2 ();
-        case LMUL_m4:  vl = __riscv_vsetvlmax_e64m4 ();
-        case LMUL_m8:  vl = __riscv_vsetvlmax_e64m8 ();
+        case LMUL_mf8: vl = __riscv_vsetvlmax_e64m1 () / 8; break;
+        case LMUL_mf4: vl = __riscv_vsetvlmax_e64m1 () / 4; break;
+        case LMUL_mf2: vl = __riscv_vsetvlmax_e64m1 () / 2; break;
+        case LMUL_m1:  vl = __riscv_vsetvlmax_e64m1 (); break;
+        case LMUL_m2:  vl = __riscv_vsetvlmax_e64m2 (); break;
+        case LMUL_m4:  vl = __riscv_vsetvlmax_e64m4 (); break;
+        case LMUL_m8:  vl = __riscv_vsetvlmax_e64m8 (); break;
         }
     }
     // Make some assurances to the compiler about the range of results,
